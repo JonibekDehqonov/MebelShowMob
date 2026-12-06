@@ -45,6 +45,18 @@ class PhotoZoomTest {
     }
 
     @Test
+    fun liftingTheLastFingerKeepsZoomedPhotoInPlace() {
+        val zoom = zoom()
+        zoom.transform(zoomChange = 2f, pan = Offset.Zero, centroid = Offset(100f, 50f))
+
+        // В событии, где все пальцы уже подняты, середины между пальцами нет.
+        zoom.transform(zoomChange = 1f, pan = Offset.Zero, centroid = Offset.Unspecified)
+
+        assertEquals(2f, zoom.scale)
+        assertEquals(Offset(-100f, -50f), zoom.offset)
+    }
+
+    @Test
     fun unzoomedPhotoDoesNotMove() {
         val zoom = zoom()
 

@@ -8,6 +8,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.geometry.isFinite
 import androidx.compose.ui.util.lerp
 
 internal const val MAX_ZOOM = 4f
@@ -37,6 +38,11 @@ internal class PhotoZoom {
      * @param centroid середина между пальцами относительно центра фото.
      */
     fun transform(zoomChange: Float, pan: Offset, centroid: Offset) {
+        // Когда поднят последний палец, середины между пальцами уже нет (Offset.Unspecified — это NaN).
+        // NaN в сдвиге уносит фото за пределы рисования, и на экране остаётся чёрный фон.
+        if (!centroid.isFinite || !zoomChange.isFinite() || !pan.isFinite) {
+            return
+        }
         val newScale = (scale * zoomChange).coerceIn(1f, MAX_ZOOM)
 
         offset = clamp(centroid - (centroid - offset) * (newScale / scale) + pan, newScale)
