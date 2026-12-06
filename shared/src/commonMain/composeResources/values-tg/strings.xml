@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MebelShow</string>
+
+    <string name="tab_home">Асосӣ</string>
+    <string name="tab_catalog">Каталог</string>
+    <string name="tab_assistant">Ёрдамчӣ</string>
+    <string name="tab_stores">Мағозаҳо</string>
+    <string name="tab_favorites">Интихобшуда</string>
+
+    <string name="search_placeholder">Диван, ҷевони купе, ошхона…</string>
+    <string name="choose_city">Шаҳрро интихоб кунед</string>
+    <string name="ai_ask">Аз ЗИ пурсед</string>
+
+    <string name="favorite_add">Ба интихобшуда</string>
+    <string name="favorite_remove">Аз интихобшуда хориҷ кардан</string>
+    <string name="old_price">Нархи пештара: %1$s</string>
+
+    <string name="empty_title">Ҳоло холӣ аст</string>
+    <string name="error_offline">Алоқа нест. Интернетро санҷед ва аз нав кӯшиш кунед.</string>
+    <string name="offline_banner">Интернет нест</string>
+    <string name="error_busy">Ҳоло дархостҳо аз ҳад зиёданд. Баъди як дақиқа аз нав кӯшиш кунед.</string>
+    <string name="error_unexpected">Хатогӣ рӯй дод. Аз нав кӯшиш кунед.</string>
+    <string name="retry">Такрор кардан</string>
+
+    <string name="all">Ҳама</string>
+    <string name="all_cities">Ҳамаи шаҳрҳо</string>
+    <string name="selected_city">Шаҳр: %1$s</string>
+
+    <string name="discounts">Тахфифҳо</string>
+    <string name="products_count">Маҳсулот: %1$d</string>
+    <string name="categories">Категорияҳо</string>
+    <string name="show_all">Ҳамаро нишон додан (%1$d)</string>
+    <string name="show_less">Печондан</string>
+
+    <string name="filter">Филтр</string>
+    <string name="filter_with_count">Филтр · %1$d</string>
+    <string name="only_discounted">Танҳо бо тахфиф</string>
+    <string name="price">Нарх</string>
+    <string name="price_from">Нарх аз</string>
+    <string name="price_from_short">аз</string>
+    <string name="price_to">Нарх то</string>
+    <string name="price_to_short">то</string>
+    <string name="material">Мавод</string>
+    <string name="color">Ранг</string>
+    <string name="reset">Тоза кардан</string>
+    <string name="reset_all">Ҳамаро тоза кардан</string>
+    <string name="show">Нишон додан</string>
+
+    <string name="sort">Тартиб</string>
+    <string name="sort_recommended">Тавсия медиҳем</string>
+    <string name="sort_new">Аввал навҳо</string>
+    <string name="sort_cheap">Аввал арзонҳо</string>
+    <string name="sort_expensive">Аввал қиматҳо</string>
+    <string name="sort_discount">Аввал тахфифи калон</string>
+
+    <string name="nothing_found">Ҳеҷ чиз ёфт нашуд</string>
+    <string name="nothing_found_hint">Бо ин филтрҳо маҳсулот нест. Яке аз филтрҳоро бардоред ё доираи нархро васеъ кунед.</string>
+
+    <string name="back">Ба қафо</string>
+    <string name="share">Мубодила кардан</string>
+    <string name="close">Пӯшидан</string>
+    <string name="product_gone">Маҳсулот ёфт нашуд</string>
+    <string name="product_gone_hint">Шояд салон онро аллакай аз фурӯш гирифтааст.</string>
+    <string name="sku">Артикул</string>
+    <string name="sku_copy">Нусхабардории артикул</string>
+    <string name="sku_copied">Артикул нусхабардорӣ шуд</string>
+    <string name="call">Занг задан</string>
+    <string name="write">Навиштан</string>
+    <string name="route">Роҳ</string>
+    <string name="all_contacts">Ҳамаи тамосҳо</string>
+    <string name="contacts_of">Тамосҳои «%1$s»</string>
+    <string name="contacts_empty">Тамосҳо нишон дода нашудаанд.</string>
+    <string name="cannot_open">Кушода нашуд: дар телефон барномаи мувофиқ нест.</string>
+    <string name="specs">Хусусиятҳо</string>
+    <string name="description">Тавсиф</string>
+    <string name="addresses">Суроғаҳо (%1$d)</string>
+    <string name="branches_count">Суроғаҳо: %1$d</string>
+    <string name="related">Боз аз ин салон</string>
+    <string name="video">Видео</string>
+    <string name="photo_number">Акси %1$d аз %2$d</string>
+    <string name="zoom_in">Калон кардани сурат</string>
+    <string name="zoom_out">Хурд кардани сурат</string>
+    <string name="contact_phone">Занг</string>
+    <string name="contact_email">Email</string>
+    <string name="contact_website">Вебсайт</string>
+
+    <string name="contact_store">Тамос гирифтан</string>
+    <string name="open_store">Кушодани салон</string>
+    <string name="store_title">Салон</string>
+    <string name="store_products">Маҳсулоти салон</string>
+    <string name="store_gone">Салон ёфт нашуд</string>
+    <string name="store_gone_hint">Шояд он дигар дар MebelShow кор намекунад.</string>
+    <string name="stores_count">Салонҳо: %1$d</string>
+    <string name="stores_empty">Ҳоло салон нест</string>
+    <string name="favorites_count">Интихобшуда · %1$d</string>
+    <string name="favorites_empty">Интихобшуда ҳоло холӣ аст</string>
+    <string name="favorites_empty_hint">Ба дилчаи маҳсулот пахш кунед — он дар ин ҷо нигоҳ дошта мешавад. Ба аккаунт ворид шудан лозим нест.</string>
+    <string name="go_to_catalog">Ба каталог гузаштан</string>
+    <string name="search_field">Ҷустуҷӯ</string>
+    <string name="search_clear_query">Пок кардан</string>
+    <string name="search_recent">Шумо ҷустед</string>
+    <string name="search_clear_history">Тоза кардан</string>
+    <string name="search_categories">Бахшҳо</string>
+    <string name="search_nothing_hint">Санҷед, ки хатои чопӣ нест, ё бо калимаи дигар нависед: «шкаф» ба ҷои «шкафчик».</string>
+    <string name="assistant_title">Ёрдамчии MebelShow</string>
+    <string name="assistant_subtitle">ЗИ · дар чанд сония ҷавоб медиҳад</string>
+    <string name="assistant_greeting">Салом! Ман ёрдамчии MebelShow ҳастам. Чӣ гуна мебел меҷӯед? Нависед — диван, ҷевон, ошхона, — ман мегӯям, ки дар куҷо дидан мумкин аст.</string>
+    <string name="assistant_suggestion_1">Дивани арзон меҷӯям</string>
+    <string name="assistant_suggestion_2">Чӣ тавр аз сайт мебел харам?</string>
+    <string name="assistant_suggestion_3">Расонидан ҳаст?</string>
+    <string name="assistant_placeholder">Саволатонро нависед…</string>
+    <string name="assistant_send">Фиристодан</string>
+    <string name="assistant_new_chat">Сӯҳбати нав</string>
+    <string name="assistant_typing">Менависад…</string>
+    <string name="assistant_disclaimer">ЗИ метавонад хато кунад. Телефон ва маълумоти шахсиро нанависед.</string>
+    <string name="assistant_busy">Ҳозир саволҳо хеле зиёданд. Каме дертар нависед ё ба мағоза занг занед.</string>
+    <string name="assistant_unavailable">Ёрдамчӣ ҳозир ҷавоб дода наметавонад. Дертар кӯшиш кунед.</string>
+    <string name="assistant_network">Пайваст ба интернет нест. Бори дигар кӯшиш кунед.</string>
+    <string name="link_search">Ҷустуҷӯи «%1$s»</string>
+    <string name="link_product">Маҳсулотро кушодан</string>
+    <string name="photo_search_open">Ҷустуҷӯ аз рӯи акс</string>
+    <string name="photo_search_loading">Мебели монандро меҷӯем…</string>
+    <string name="photo_search_loading_hint">Одатан чанд сония вақт мегирад</string>
+    <string name="photo_search_another">Акси дигар</string>
+    <string name="photo_search_not_found">Дар акс мебелро шинохта натавонистем. Аксеро интихоб кунед, ки дар он ашё пурра намоён аст.</string>
+    <string name="photo_search_format">Аксро кушода натавонистем. Акси JPG ё PNG-ро интихоб кунед.</string>
+    <string name="photo_search_busy">Ҳоло дархостҳо хеле зиёданд. Пас аз чанд дақиқа кӯшиш кунед.</string>
+    <string name="photo_search_unavailable">Ҷустуҷӯ аз рӯи акс ҳоло кор намекунад. Баъдтар кӯшиш кунед ё молро аз рӯи ном ҷӯед.</string>
+    <string name="photo_search_network">Пайваст ба интернет нест. Бори дигар кӯшиш кунед.</string>
+</resources>

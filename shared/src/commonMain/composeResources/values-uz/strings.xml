@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MebelShow</string>
+
+    <string name="tab_home">Bosh sahifa</string>
+    <string name="tab_catalog">Katalog</string>
+    <string name="tab_assistant">Yordamchi</string>
+    <string name="tab_stores">Doʻkonlar</string>
+    <string name="tab_favorites">Saralangan</string>
+
+    <string name="search_placeholder">Divan, shkaf-kupe, oshxona…</string>
+    <string name="choose_city">Shaharni tanlang</string>
+    <string name="ai_ask">AIʼdan soʻrang</string>
+
+    <string name="favorite_add">Saralanganga</string>
+    <string name="favorite_remove">Saralangandan olib tashlash</string>
+    <string name="old_price">Eski narxi: %1$s</string>
+
+    <string name="empty_title">Hozircha boʻsh</string>
+    <string name="error_offline">Aloqa yoʻq. Internetni tekshirib, qayta urinib koʻring.</string>
+    <string name="offline_banner">Internet yoʻq</string>
+    <string name="error_busy">Hozir soʻrovlar juda koʻp. Bir daqiqadan keyin qayta urinib koʻring.</string>
+    <string name="error_unexpected">Xatolik yuz berdi. Qayta urinib koʻring.</string>
+    <string name="retry">Qayta urinish</string>
+
+    <string name="all">Barchasi</string>
+    <string name="all_cities">Barcha shaharlar</string>
+    <string name="selected_city">Shahar: %1$s</string>
+
+    <string name="discounts">Chegirmalar</string>
+    <string name="products_count">Mahsulot: %1$d</string>
+    <string name="categories">Turkumlar</string>
+    <string name="show_all">Barchasini koʻrsatish (%1$d)</string>
+    <string name="show_less">Yigʻish</string>
+
+    <string name="filter">Filtr</string>
+    <string name="filter_with_count">Filtr · %1$d</string>
+    <string name="only_discounted">Faqat chegirmadagilar</string>
+    <string name="price">Narx</string>
+    <string name="price_from">Narx (dan)</string>
+    <string name="price_from_short">dan</string>
+    <string name="price_to">Narx (gacha)</string>
+    <string name="price_to_short">gacha</string>
+    <string name="material">Material</string>
+    <string name="color">Rang</string>
+    <string name="reset">Tozalash</string>
+    <string name="reset_all">Hammasini tozalash</string>
+    <string name="show">Koʻrsatish</string>
+
+    <string name="sort">Saralash</string>
+    <string name="sort_recommended">Tavsiya etamiz</string>
+    <string name="sort_new">Avval yangilari</string>
+    <string name="sort_cheap">Avval arzonlari</string>
+    <string name="sort_expensive">Avval qimmatlari</string>
+    <string name="sort_discount">Avval katta chegirma</string>
+
+    <string name="nothing_found">Hech narsa topilmadi</string>
+    <string name="nothing_found_hint">Bunday filtrlar bilan mahsulot yoʻq. Filtrlardan birini olib tashlang yoki narx oraligʻini kengaytiring.</string>
+
+    <string name="back">Orqaga</string>
+    <string name="share">Ulashish</string>
+    <string name="close">Yopish</string>
+    <string name="product_gone">Mahsulot topilmadi</string>
+    <string name="product_gone_hint">Ehtimol, salon uni sotuvdan olib qoʻygan.</string>
+    <string name="sku">Artikul</string>
+    <string name="sku_copy">Artikulni nusxalash</string>
+    <string name="sku_copied">Artikul nusxalandi</string>
+    <string name="call">Qoʻngʻiroq qilish</string>
+    <string name="write">Yozish</string>
+    <string name="route">Yoʻnalish</string>
+    <string name="all_contacts">Barcha kontaktlar</string>
+    <string name="contacts_of">«%1$s» kontaktlari</string>
+    <string name="contacts_empty">Kontaktlar koʻrsatilmagan.</string>
+    <string name="cannot_open">Ochib boʻlmadi: telefonda mos ilova yoʻq.</string>
+    <string name="specs">Xususiyatlar</string>
+    <string name="description">Tavsif</string>
+    <string name="addresses">Manzillar (%1$d)</string>
+    <string name="branches_count">Manzillar: %1$d</string>
+    <string name="related">Shu salondan yana</string>
+    <string name="video">Video</string>
+    <string name="photo_number">%2$d tadan %1$d-rasm</string>
+    <string name="zoom_in">Rasmni kattalashtirish</string>
+    <string name="zoom_out">Rasmni kichraytirish</string>
+    <string name="contact_phone">Qoʻngʻiroq</string>
+    <string name="contact_email">Email</string>
+    <string name="contact_website">Veb-sayt</string>
+
+    <string name="contact_store">Bogʻlanish</string>
+    <string name="open_store">Salonni ochish</string>
+    <string name="store_title">Salon</string>
+    <string name="store_products">Salon mahsulotlari</string>
+    <string name="store_gone">Salon topilmadi</string>
+    <string name="store_gone_hint">Ehtimol, u endi MebelShowʼda ishlamaydi.</string>
+    <string name="stores_count">Salonlar: %1$d</string>
+    <string name="stores_empty">Hozircha salon yoʻq</string>
+    <string name="favorites_count">Saralangan · %1$d</string>
+    <string name="favorites_empty">Saralanganlar hozircha boʻsh</string>
+    <string name="favorites_empty_hint">Mahsulotdagi yurakchani bosing — u shu yerda saqlanadi. Akkauntga kirish shart emas.</string>
+    <string name="go_to_catalog">Katalogga oʻtish</string>
+    <string name="search_field">Qidiruv</string>
+    <string name="search_clear_query">Oʻchirish</string>
+    <string name="search_recent">Siz qidirgansiz</string>
+    <string name="search_clear_history">Tozalash</string>
+    <string name="search_categories">Boʻlimlar</string>
+    <string name="search_nothing_hint">Xato yozilmaganini tekshiring yoki boshqacha yozing: «шкафчик» oʻrniga «шкаф».</string>
+    <string name="assistant_title">MebelShow yordamchisi</string>
+    <string name="assistant_subtitle">Sunʼiy intellekt · bir necha soniyada javob beradi</string>
+    <string name="assistant_greeting">Assalomu alaykum! Men MebelShow yordamchisiman. Qanday mebel qidiryapsiz? Divan, shkaf, oshxona — yozing, qayerdan koʻrish mumkinligini aytaman.</string>
+    <string name="assistant_suggestion_1">Arzon divan qidiryapman</string>
+    <string name="assistant_suggestion_2">Saytdan qanday sotib olaman?</string>
+    <string name="assistant_suggestion_3">Yetkazib berish bormi?</string>
+    <string name="assistant_placeholder">Savolingizni yozing…</string>
+    <string name="assistant_send">Yuborish</string>
+    <string name="assistant_new_chat">Yangi suhbat</string>
+    <string name="assistant_typing">Yozmoqda…</string>
+    <string name="assistant_disclaimer">Sunʼiy intellekt xato qilishi mumkin. Telefon va shaxsiy maʼlumotlarni yozmang.</string>
+    <string name="assistant_busy">Hozir savollar juda koʻp. Birozdan soʻng yozing yoki doʻkonga qoʻngʻiroq qiling.</string>
+    <string name="assistant_unavailable">Yordamchi hozir javob bera olmayapti. Keyinroq urinib koʻring.</string>
+    <string name="assistant_network">Internet bilan aloqa yoʻq. Qayta urinib koʻring.</string>
+    <string name="link_search">«%1$s» qidiruvi</string>
+    <string name="link_product">Mahsulotni ochish</string>
+    <string name="photo_search_open">Rasm boʻyicha qidirish</string>
+    <string name="photo_search_loading">Oʻxshash mebel qidirilmoqda…</string>
+    <string name="photo_search_loading_hint">Odatda bir necha soniya vaqt oladi</string>
+    <string name="photo_search_another">Boshqa rasm</string>
+    <string name="photo_search_not_found">Rasmda mebel aniqlanmadi. Buyum toʻliq koʻrinadigan rasmni tanlang.</string>
+    <string name="photo_search_format">Rasmni ochib boʻlmadi. JPG yoki PNG formatidagi rasmni tanlang.</string>
+    <string name="photo_search_busy">Hozir soʻrovlar juda koʻp. Bir necha daqiqadan soʻng urinib koʻring.</string>
+    <string name="photo_search_unavailable">Rasm boʻyicha qidiruv hozir ishlamayapti. Keyinroq urinib koʻring yoki mahsulotni nomi boʻyicha qidiring.</string>
+    <string name="photo_search_network">Internet bilan aloqa yoʻq. Qayta urinib koʻring.</string>
+</resources>

@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MebelShow</string>
+
+    <string name="tab_home">Главная</string>
+    <string name="tab_catalog">Каталог</string>
+    <string name="tab_assistant">Помощник</string>
+    <string name="tab_stores">Магазины</string>
+    <string name="tab_favorites">Избранное</string>
+
+    <string name="search_placeholder">Диван, шкаф-купе, кухня…</string>
+    <string name="choose_city">Выберите город</string>
+    <string name="ai_ask">Спросить ИИ</string>
+
+    <string name="favorite_add">В избранное</string>
+    <string name="favorite_remove">Убрать из избранного</string>
+    <string name="old_price">Старая цена: %1$s</string>
+
+    <string name="empty_title">Пока пусто</string>
+    <string name="error_offline">Нет связи. Проверьте интернет и попробуйте ещё раз.</string>
+    <string name="offline_banner">Нет интернета</string>
+    <string name="error_busy">Сейчас слишком много запросов. Попробуйте через минуту.</string>
+    <string name="error_unexpected">Что-то пошло не так. Попробуйте ещё раз.</string>
+    <string name="retry">Повторить</string>
+
+    <string name="all">Все</string>
+    <string name="all_cities">Все города</string>
+    <string name="selected_city">Город: %1$s</string>
+
+    <string name="discounts">Скидки</string>
+    <string name="products_count">Товаров: %1$d</string>
+    <string name="categories">Категории</string>
+    <string name="show_all">Показать все (%1$d)</string>
+    <string name="show_less">Свернуть</string>
+
+    <string name="filter">Фильтр</string>
+    <string name="filter_with_count">Фильтр · %1$d</string>
+    <string name="only_discounted">Только со скидкой</string>
+    <string name="price">Цена</string>
+    <string name="price_from">Цена от</string>
+    <string name="price_from_short">от</string>
+    <string name="price_to">Цена до</string>
+    <string name="price_to_short">до</string>
+    <string name="material">Материал</string>
+    <string name="color">Цвет</string>
+    <string name="reset">Сбросить</string>
+    <string name="reset_all">Сбросить всё</string>
+    <string name="show">Показать</string>
+
+    <string name="sort">Сортировка</string>
+    <string name="sort_recommended">Рекомендуем</string>
+    <string name="sort_new">Сначала новые</string>
+    <string name="sort_cheap">Сначала дешёвые</string>
+    <string name="sort_expensive">Сначала дорогие</string>
+    <string name="sort_discount">Сначала большая скидка</string>
+
+    <string name="nothing_found">Ничего не нашлось</string>
+    <string name="nothing_found_hint">С такими фильтрами товаров нет. Уберите один из фильтров или расширьте диапазон цены.</string>
+
+    <string name="back">Назад</string>
+    <string name="share">Поделиться</string>
+    <string name="close">Закрыть</string>
+    <string name="product_gone">Товар не найден</string>
+    <string name="product_gone_hint">Возможно, салон уже снял его с продажи.</string>
+    <string name="sku">Артикул</string>
+    <string name="sku_copy">Скопировать артикул</string>
+    <string name="sku_copied">Артикул скопирован</string>
+    <string name="call">Позвонить</string>
+    <string name="write">Написать</string>
+    <string name="route">Маршрут</string>
+    <string name="all_contacts">Все контакты</string>
+    <string name="contacts_of">Контакты «%1$s»</string>
+    <string name="contacts_empty">Контакты не указаны.</string>
+    <string name="cannot_open">Не удалось открыть: на телефоне нет подходящего приложения.</string>
+    <string name="specs">Характеристики</string>
+    <string name="description">Описание</string>
+    <string name="addresses">Адреса (%1$d)</string>
+    <string name="branches_count">Адресов: %1$d</string>
+    <string name="related">Ещё из этого салона</string>
+    <string name="video">Видео</string>
+    <string name="photo_number">Фото %1$d из %2$d</string>
+    <string name="zoom_in">Увеличить фото</string>
+    <string name="zoom_out">Уменьшить фото</string>
+    <string name="contact_phone">Звонок</string>
+    <string name="contact_email">Email</string>
+    <string name="contact_website">Веб-сайт</string>
+
+    <string name="contact_store">Связаться</string>
+    <string name="open_store">Открыть салон</string>
+    <string name="store_title">Салон</string>
+    <string name="store_products">Товары салона</string>
+    <string name="store_gone">Салон не найден</string>
+    <string name="store_gone_hint">Возможно, он больше не работает на MebelShow.</string>
+    <string name="stores_count">Салонов: %1$d</string>
+    <string name="stores_empty">Салонов пока нет</string>
+    <string name="favorites_count">Избранное · %1$d</string>
+    <string name="favorites_empty">В избранном пока пусто</string>
+    <string name="favorites_empty_hint">Нажмите на сердечко у товара — он сохранится здесь. Входить в аккаунт не нужно.</string>
+    <string name="go_to_catalog">Перейти в каталог</string>
+    <string name="search_field">Поиск</string>
+    <string name="search_clear_query">Стереть</string>
+    <string name="search_recent">Вы искали</string>
+    <string name="search_clear_history">Очистить</string>
+    <string name="search_categories">Разделы</string>
+    <string name="search_nothing_hint">Проверьте, нет ли опечатки, или напишите по-другому: «шкаф» вместо «шкафчик».</string>
+    <string name="assistant_title">Помощник MebelShow</string>
+    <string name="assistant_subtitle">ИИ · отвечает за пару секунд</string>
+    <string name="assistant_greeting">Здравствуйте! Я помощник MebelShow. Какую мебель ищете? Напишите — диван, шкаф, кухню, — и я подскажу, где посмотреть.</string>
+    <string name="assistant_suggestion_1">Ищу недорогой диван</string>
+    <string name="assistant_suggestion_2">Как купить мебель на сайте?</string>
+    <string name="assistant_suggestion_3">Есть ли доставка?</string>
+    <string name="assistant_placeholder">Напишите вопрос…</string>
+    <string name="assistant_send">Отправить</string>
+    <string name="assistant_new_chat">Новый диалог</string>
+    <string name="assistant_typing">Печатает…</string>
+    <string name="assistant_disclaimer">ИИ может ошибаться. Не пишите телефон и личные данные.</string>
+    <string name="assistant_busy">Сейчас слишком много вопросов. Напишите чуть позже или позвоните в магазин.</string>
+    <string name="assistant_unavailable">Помощник сейчас не отвечает. Попробуйте позже.</string>
+    <string name="assistant_network">Нет связи с интернетом. Попробуйте ещё раз.</string>
+    <string name="link_search">Поиск «%1$s»</string>
+    <string name="link_product">Открыть товар</string>
+    <string name="photo_search_open">Найти по фото</string>
+    <string name="photo_search_loading">Ищем похожую мебель…</string>
+    <string name="photo_search_loading_hint">Обычно это занимает несколько секунд</string>
+    <string name="photo_search_another">Другое фото</string>
+    <string name="photo_search_not_found">На фото не удалось узнать мебель. Попробуйте снимок, где предмет виден целиком.</string>
+    <string name="photo_search_format">Не удалось открыть фото. Выберите снимок в формате JPG или PNG.</string>
+    <string name="photo_search_busy">Сейчас слишком много запросов. Попробуйте через несколько минут.</string>
+    <string name="photo_search_unavailable">Поиск по фото сейчас не работает. Попробуйте позже или найдите товар по названию.</string>
+    <string name="photo_search_network">Нет связи с интернетом. Попробуйте ещё раз.</string>
+</resources>

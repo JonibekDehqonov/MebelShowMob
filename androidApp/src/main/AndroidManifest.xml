@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:name=".MebelShowApplication"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.MebelShow">
+
+        <!-- singleTask: ссылка из мессенджера открывается в уже запущенном приложении, а не во второй копии. -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <!--
+                Ссылки на сайт открываются в приложении. Проверку делает сама система
+                по mebelshow.com/.well-known/assetlinks.json. Только страницы, которые
+                есть в приложении (пути — как в parseSiteLink); остальное остаётся браузеру.
+            -->
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https" />
+                <data android:host="mebelshow.com" />
+                <data android:host="www.mebelshow.com" />
+                <data android:pathPrefix="/mahsulot/" />
+                <data android:pathPrefix="/dokon/" />
+                <data android:path="/dokonlar" />
+                <data android:pathPrefix="/katalog" />
+                <data android:path="/chegirmalar" />
+                <data android:path="/search" />
+                <data android:path="/sevimlilar" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

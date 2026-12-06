@@ -1,0 +1,17 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# Ключ подписи и пароли никогда не попадают в репозиторий.
+*.jks
+*.keystore
+*.p12
+keystore.properties
+google-services.json
