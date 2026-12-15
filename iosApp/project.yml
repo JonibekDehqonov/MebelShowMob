@@ -1,0 +1,49 @@
+# Проект Xcode собирается из этого файла: на Mac `brew install xcodegen`, затем `xcodegen` в этой папке.
+# iosApp.xcodeproj не храним в git — он пересоздаётся командой выше.
+name: iosApp
+options:
+  bundleIdPrefix: com.mebelshow
+  deploymentTarget:
+    iOS: "15.0"
+settings:
+  base:
+    # Как versionName / versionCode в androidApp/build.gradle.kts.
+    MARKETING_VERSION: 1.0.0
+    CURRENT_PROJECT_VERSION: 1
+targets:
+  iosApp:
+    type: application
+    platform: iOS
+    sources:
+      - path: iosApp
+    settings:
+      base:
+        PRODUCT_NAME: MebelShow
+        PRODUCT_BUNDLE_IDENTIFIER: com.mebelshow.app
+        INFOPLIST_FILE: iosApp/Info.plist
+        CODE_SIGN_ENTITLEMENTS: iosApp/iosApp.entitlements
+        CODE_SIGN_STYLE: Automatic
+        # Team ID из Apple Developer — вписать один раз.
+        DEVELOPMENT_TEAM: ""
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SWIFT_VERSION: "5.0"
+        # Скрипту сборки Kotlin нужен доступ к папке проекта.
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+        FRAMEWORK_SEARCH_PATHS:
+          - $(inherited)
+          - $(SRCROOT)/../shared/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)
+        OTHER_LDFLAGS:
+          - $(inherited)
+          - -framework
+          - Shared
+    preBuildScripts:
+      - name: Compile Kotlin Framework
+        basedOnDependencyAnalysis: false
+        script: |
+          if [ "YES" = "$OVERRIDE_KOTLIN_BUILD_IDE_SUPPORTED" ]; then
+            echo "Kotlin уже собран из IDE"
+            exit 0
+          fi
+          cd "$SRCROOT/.."
+          ./gradlew :shared:embedAndSignAppleFrameworkForXcode

@@ -17,7 +17,10 @@ private class IosActions : PlatformActions {
         val target = NSURL.URLWithString(url) ?: return false
         val application = UIApplication.sharedApplication
 
-        if (!application.canOpenURL(target)) {
+        // Сайты, t.me и wa.me открываются всегда. Для tel: и других схем canOpenURL
+        // отвечает правду, только если схема перечислена в Info.plist (LSApplicationQueriesSchemes).
+        val isWeb = target.scheme == "https" || target.scheme == "http"
+        if (!isWeb && !application.canOpenURL(target)) {
             return false
         }
 
@@ -37,15 +40,15 @@ private class IosActions : PlatformActions {
     override fun copy(text: String) {
         UIPasteboard.generalPasteboard.string = text
     }
+}
 
-    /** Показывать окно нужно поверх того экрана, что открыт сейчас. */
-    private fun topController(): UIViewController? {
-        var controller = UIApplication.sharedApplication.keyWindow?.rootViewController
+/** Показывать окно нужно поверх того экрана, что открыт сейчас. Им пользуется и выбор фото. */
+internal fun topController(): UIViewController? {
+    var controller = UIApplication.sharedApplication.keyWindow?.rootViewController
 
-        while (controller?.presentedViewController != null) {
-            controller = controller.presentedViewController
-        }
-
-        return controller
+    while (controller?.presentedViewController != null) {
+        controller = controller.presentedViewController
     }
+
+    return controller
 }
