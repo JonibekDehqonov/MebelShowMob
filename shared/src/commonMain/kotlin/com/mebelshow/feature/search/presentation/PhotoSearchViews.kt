@@ -27,6 +27,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.mebelshow.core.design.components.AppSheet
 import com.mebelshow.core.design.components.PrimaryButton
+import com.mebelshow.core.design.components.SecondaryButton
 import com.mebelshow.core.design.components.SheetContent
 import com.mebelshow.core.design.icons.AppIcons
 import com.mebelshow.core.design.theme.AppDimens
@@ -43,6 +44,8 @@ import com.mebelshow.resources.photo_search_network
 import com.mebelshow.resources.photo_search_not_found
 import com.mebelshow.resources.photo_search_open
 import com.mebelshow.resources.photo_search_unavailable
+import com.mebelshow.resources.photo_source_camera
+import com.mebelshow.resources.photo_source_gallery
 import org.jetbrains.compose.resources.stringResource
 
 /** Кнопка в поле поиска: видно иконку, нажимается 48 dp. */
@@ -58,6 +61,41 @@ internal fun PhotoButton(onClick: () -> Unit) {
             .clickable(onClickLabel = label, role = Role.Button, onClick = onClick),
     ) {
         Icon(AppIcons.Camera, label, Modifier.size(20.dp), tint = AppTheme.colors.text)
+    }
+}
+
+/** Откуда взять фото: снять сейчас или взять готовое из галереи. Камера — главное действие. */
+@Composable
+internal fun PhotoSourceSheet(onCamera: () -> Unit, onGallery: () -> Unit, onDismiss: () -> Unit) {
+    AppSheet(onDismiss) { close ->
+        SheetContent(
+            title = stringResource(Res.string.photo_search_open),
+            modifier = Modifier.navigationBarsPadding().padding(bottom = 16.dp),
+        ) {
+            Column(
+                verticalArrangement = Arrangement.spacedBy(10.dp),
+                modifier = Modifier.padding(horizontal = AppDimens.SheetPadding),
+            ) {
+                PrimaryButton(
+                    text = stringResource(Res.string.photo_source_camera),
+                    onClick = {
+                        close()
+                        onCamera()
+                    },
+                    icon = AppIcons.Camera,
+                    modifier = Modifier.fillMaxWidth(),
+                )
+                SecondaryButton(
+                    text = stringResource(Res.string.photo_source_gallery),
+                    onClick = {
+                        close()
+                        onGallery()
+                    },
+                    icon = AppIcons.Image,
+                    modifier = Modifier.fillMaxWidth(),
+                )
+            }
+        }
     }
 }
 

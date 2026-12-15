@@ -124,6 +124,20 @@ class HomeViewModelTest : MainDispatcherTest() {
     }
 
     @Test
+    fun categoryThatRanOutOfProductsIsDeselectedAfterRefresh() = runTest {
+        val viewModel = viewModel()
+        viewModel.selectCategory("sofas")
+        advanceUntilIdle()
+
+        catalog.freshCategories = Outcome.Success(listOf(category("beds", id = 3)))
+        viewModel.refresh()
+        advanceUntilIdle()
+
+        assertEquals(null, viewModel.state.value.selectedCategory)
+        assertEquals(emptySet(), feedRequests().last().categories)
+    }
+
+    @Test
     fun discountsOpenInTheCatalogWithoutItsOldFilter() = runTest {
         catalogFilter.set(ProductFilter(material = "Дуб"))
 

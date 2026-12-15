@@ -97,6 +97,11 @@ internal object AppIcons {
         "M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3Z",
         "M12 16a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z",
     )
+    val Image by icon(
+        "M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z",
+        "M9 7a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z",
+        "m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21",
+    )
 
     // Контакты — из components/contact-icon.blade.php.
     val Telegram by icon(

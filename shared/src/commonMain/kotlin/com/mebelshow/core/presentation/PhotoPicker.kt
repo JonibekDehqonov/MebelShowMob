@@ -25,3 +25,13 @@ internal sealed interface PickedPhoto {
  */
 @Composable
 internal expect fun rememberPhotoPicker(onPicked: (PickedPhoto?) -> Unit): (() -> Unit)?
+
+/**
+ * Снимок камерой телефона. Разрешения на камеру не просит: снимает системное
+ * приложение камеры и само отдаёт готовый файл.
+ *
+ * @param onPicked null — человек закрыл камеру, ничего не сняв.
+ * @return открыть камеру; null — камеры нет или на этой платформе она пока не подключена.
+ */
+@Composable
+internal expect fun rememberCameraCapture(onPicked: (PickedPhoto?) -> Unit): (() -> Unit)?

@@ -120,6 +120,8 @@
     <string name="link_search">«%1$s» qidiruvi</string>
     <string name="link_product">Mahsulotni ochish</string>
     <string name="photo_search_open">Rasm boʻyicha qidirish</string>
+    <string name="photo_source_camera">Suratga olish</string>
+    <string name="photo_source_gallery">Galereyadan tanlash</string>
     <string name="photo_search_loading">Oʻxshash mebel qidirilmoqda…</string>
     <string name="photo_search_loading_hint">Odatda bir necha soniya vaqt oladi</string>
     <string name="photo_search_another">Boshqa rasm</string>

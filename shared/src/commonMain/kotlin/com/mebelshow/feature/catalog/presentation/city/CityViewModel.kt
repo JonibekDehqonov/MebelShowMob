@@ -2,6 +2,7 @@ package com.mebelshow.feature.catalog.presentation.city
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.mebelshow.core.domain.Outcome
 import com.mebelshow.core.presentation.UiState
 import com.mebelshow.core.presentation.toUiState
 import com.mebelshow.feature.catalog.domain.CatalogRepository
@@ -11,6 +12,7 @@ import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
@@ -36,6 +38,9 @@ class CityViewModel(
 
     init {
         load()
+        viewModelScope.launch {
+            combine(cities, choice.slug, ::CityUiState).collectLatest(::resetCityWithoutProducts)
+        }
     }
 
     /** Уже загруженный список второй раз не запрашивается. */
@@ -52,5 +57,27 @@ class CityViewModel(
 
     fun choose(slug: String?) {
         viewModelScope.launch { choice.choose(slug) }
+    }
+
+    /**
+     * Сервер присылает только города с товарами. Если в выбранном они кончились,
+     * его нет и в списке: шапка писала бы «Все города» над пустой лентой.
+     */
+    private suspend fun resetCityWithoutProducts(shown: CityUiState) {
+        val slug = shown.selectedSlug ?: return
+        val known = (shown.cities as? UiState.Content)?.value ?: return
+
+        if (known.any { it.slug == slug }) {
+            return
+        }
+
+        // Город мог прийти по ссылке, а сохранённый список — устареть.
+        val fresh = (catalog.cities(refresh = true) as? Outcome.Success)?.value ?: return
+
+        if (fresh.any { it.slug == slug }) {
+            cities.value = UiState.Content(fresh)
+        } else {
+            choice.choose(null)
+        }
     }
 }

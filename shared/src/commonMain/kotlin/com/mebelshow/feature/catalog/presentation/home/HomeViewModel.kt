@@ -114,6 +114,11 @@ class HomeViewModel(
 
             if (result is Outcome.Success) {
                 categories.value = result.value
+
+                // Товары в выбранной кончились: её чипа больше нет, снять выбор было бы нечем.
+                if (result.value.none { it.slug == selectedCategory.value }) {
+                    selectedCategory.value = null
+                }
             }
         }
     }

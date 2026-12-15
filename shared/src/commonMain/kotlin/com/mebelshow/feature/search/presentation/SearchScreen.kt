@@ -29,7 +29,10 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -55,6 +58,7 @@ import com.mebelshow.core.design.theme.AppShapes
 import com.mebelshow.core.design.theme.AppTheme
 import com.mebelshow.core.presentation.FavoriteMarks
 import com.mebelshow.core.presentation.ProductGrid
+import com.mebelshow.core.presentation.rememberCameraCapture
 import com.mebelshow.core.presentation.rememberPhotoPicker
 import com.mebelshow.core.presentation.ProductGridActions
 import com.mebelshow.core.presentation.UiState
@@ -96,7 +100,16 @@ fun SearchScreen(
     viewModel: SearchViewModel = koinViewModel(key = "search:$initialQuery") { parametersOf(initialQuery) },
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
-    val pickPhoto = rememberPhotoPicker(viewModel::searchByPhoto)
+    val pickFromGallery = rememberPhotoPicker(viewModel::searchByPhoto)
+    val takePhoto = rememberCameraCapture(viewModel::searchByPhoto)
+    var isChoosingSource by rememberSaveable { mutableStateOf(false) }
+    // Есть и камера, и галерея — спрашиваем; есть что-то одно — сразу открываем его.
+    val pickPhoto: (() -> Unit)? =
+        if (takePhoto != null && pickFromGallery != null) {
+            { isChoosingSource = true }
+        } else {
+            takePhoto ?: pickFromGallery
+        }
 
     LaunchedEffect(state.photo) {
         val photo = state.photo
@@ -130,6 +143,10 @@ fun SearchScreen(
         callbacks = SearchCallbacks(onBack, onCategoryClick),
         focusOnStart = initialQuery.isBlank(),
     )
+
+    if (isChoosingSource && takePhoto != null && pickFromGallery != null) {
+        PhotoSourceSheet(onCamera = takePhoto, onGallery = pickFromGallery, onDismiss = { isChoosingSource = false })
+    }
 }
 
 internal class SearchActions(

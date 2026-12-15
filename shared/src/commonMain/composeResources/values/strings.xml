@@ -120,6 +120,8 @@
     <string name="link_search">Поиск «%1$s»</string>
     <string name="link_product">Открыть товар</string>
     <string name="photo_search_open">Найти по фото</string>
+    <string name="photo_source_camera">Сфотографировать</string>
+    <string name="photo_source_gallery">Выбрать из галереи</string>
     <string name="photo_search_loading">Ищем похожую мебель…</string>
     <string name="photo_search_loading_hint">Обычно это занимает несколько секунд</string>
     <string name="photo_search_another">Другое фото</string>

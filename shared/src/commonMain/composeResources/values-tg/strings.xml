@@ -120,6 +120,8 @@
     <string name="link_search">Ҷустуҷӯи «%1$s»</string>
     <string name="link_product">Маҳсулотро кушодан</string>
     <string name="photo_search_open">Ҷустуҷӯ аз рӯи акс</string>
+    <string name="photo_source_camera">Акс гирифтан</string>
+    <string name="photo_source_gallery">Аз галерея интихоб кардан</string>
     <string name="photo_search_loading">Мебели монандро меҷӯем…</string>
     <string name="photo_search_loading_hint">Одатан чанд сония вақт мегирад</string>
     <string name="photo_search_another">Акси дигар</string>

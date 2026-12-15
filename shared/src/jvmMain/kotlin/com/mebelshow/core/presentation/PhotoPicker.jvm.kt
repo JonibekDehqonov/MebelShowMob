@@ -70,3 +70,7 @@ private fun readJpeg(file: File): PickedPhoto {
 
     return PickedPhoto.Jpeg(output.toByteArray())
 }
+
+/** На компьютере камеры нет: остаётся выбор файла. */
+@Composable
+internal actual fun rememberCameraCapture(onPicked: (PickedPhoto?) -> Unit): (() -> Unit)? = null

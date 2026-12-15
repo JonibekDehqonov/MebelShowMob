@@ -51,4 +51,26 @@ class CityViewModelTest : MainDispatcherTest() {
         assertEquals(UiState.Content(listOf(khujand)), viewModel.state.value.cities)
         assertEquals(2, catalog.calls.size)
     }
+
+    @Test
+    fun cityThatRanOutOfProductsIsReset() = runTest {
+        val choice = FakeCityChoice("khorog")
+        val viewModel = CityViewModel(FakeCatalog(cities = Outcome.Success(listOf(khujand))), choice)
+        advanceUntilIdle()
+
+        assertNull(choice.slug.value)
+        assertEquals(UiState.Content(listOf(khujand)), viewModel.state.value.cities)
+    }
+
+    @Test
+    fun cityMissingOnlyFromTheSavedListIsKept() = runTest {
+        val choice = FakeCityChoice("khorog")
+        val catalog = FakeCatalog(cities = Outcome.Success(listOf(khujand)))
+        catalog.freshCities = Outcome.Success(listOf(khujand, city("khorog", name = "Хорог")))
+        val viewModel = CityViewModel(catalog, choice)
+        advanceUntilIdle()
+
+        assertEquals("khorog", choice.slug.value)
+        assertEquals("Хорог", viewModel.state.value.selectedName)
+    }
 }
