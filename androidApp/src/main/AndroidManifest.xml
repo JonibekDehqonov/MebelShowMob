@@ -17,11 +17,17 @@
         android:label="@string/app_name"
         android:theme="@style/Theme.MebelShow">
 
-        <!-- singleTask: ссылка из мессенджера открывается в уже запущенном приложении, а не во второй копии. -->
+        <!--
+            singleTask: ссылка из мессенджера открывается в уже запущенном приложении, а не во второй копии.
+            adjustResize: окно не сдвигается под клавиатуру — поле ввода поднимает сам экран по WindowInsets.ime.
+            Без этого Samsung (Android 11) сдвигал всё окно вверх, и в помощнике поле поднималось дважды,
+            оставляя пустое место над клавиатурой.
+        -->
         <activity
             android:name=".MainActivity"
             android:exported="true"
-            android:launchMode="singleTask">
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
